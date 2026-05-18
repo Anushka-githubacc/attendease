@@ -4,7 +4,7 @@ import Home from './pages/Home'
 import Login from './pages/Login'
 import Dashboard from './pages/Dashboard'
 import Students from './pages/Students'
-import Attendance from './pages/Attendance'
+import Attendance from './pages/Attendance.jsx'
 import Reports from './pages/Reports'
 
 function App() {
