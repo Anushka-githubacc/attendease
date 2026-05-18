@@ -1,0 +1,18 @@
+/* Student Dashboard Styles */
+.dashboard-content { padding: 24px 40px; max-width: 1200px }
+.student-banner { display:flex; gap:20px; align-items:center; background:linear-gradient(90deg,#fff,#fbf8ff); padding:16px; border-radius:12px }
+.student-banner img{ width:240px; border-radius:12px }
+.banner-info h2{ margin:0; font-size:20px }
+.banner-info span{ color:#7c3aed; font-weight:800 }
+.btn-primary{ background:linear-gradient(90deg,#7c3aed,#5b21b6); color:#fff; padding:10px 14px; border-radius:8px; border:none; cursor:pointer }
+.student-grid{ display:grid; grid-template-columns:1fr 320px; gap:24px; margin-top:20px }
+.subject-cards{ display:flex; gap:14px; flex-wrap:wrap }
+.subject-card{ background:#fff; padding:14px; border-radius:10px; box-shadow:0 6px 24px rgba(31,17,71,0.04); width: calc(50% - 7px) }
+.subject-att{ font-size:18px; font-weight:800; color:#1f1147; margin-top:8px }
+.student-side .card{ background:#fff; padding:12px; border-radius:10px; margin-bottom:12px }
+
+@media (max-width: 900px){
+  .student-grid{ grid-template-columns:1fr }
+  .subject-card{ width:100% }
+  .dashboard-content{ padding:16px }
+}
